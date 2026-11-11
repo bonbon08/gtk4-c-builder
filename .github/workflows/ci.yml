@@ -1,0 +1,33 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Abhängigkeiten
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends \
+            libgtk-4-dev libgtk-4-bin libxml2-dev libjson-glib-dev \
+            meson ninja-build gcc python3 pkg-config
+
+      - name: Bauen
+        run: |
+          meson setup build
+          ninja -C build
+
+      - name: Testen
+        run: meson test -C build --print-errorlogs
+
+      - name: Testprotokoll
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: testlog
+          path: build/meson-logs/testlog.txt

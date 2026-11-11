@@ -1,0 +1,2 @@
+option('mcp', type : 'feature', value : 'auto',
+  description : 'MCP-Server gtkb-mcp bauen (braucht json-glib)')
