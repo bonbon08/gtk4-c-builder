@@ -1,5 +1,7 @@
 # gtk4-c-builder
 
+**Deutsch** | [English](README.en.md)
+
 **Oberflächen für GTK 4 zusammenklicken – und als fertige C-Bibliothek ins eigene Programm einbinden.**
 
 *Build GTK 4 user interfaces visually (or let an AI assistant build them via MCP) and get a small, type-checked C module for your program.*
