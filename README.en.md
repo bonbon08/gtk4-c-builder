@@ -93,16 +93,16 @@ claude mcp add gtkb -- /path/to/build/gtkb-mcp
 
 The assistant can then carry out requests such as "Build me a login window with user, password and a sign-in
 button and generate the C code". Tools, configuration for other clients and an example are in
-[docs/mcp.md](docs/mcp.md) (German).
+[docs/en/mcp.md](docs/en/mcp.md).
 
 ## Documentation
 
-The detailed documents are in German:
+More documentation:
 
-- [Designer](docs/designer.md): use, shortcuts, rules for dropping elements
-- [Generated code](docs/codegen.md): structure, functions, handlers, `gtkbgen` options
-- [MCP server](docs/mcp.md): setup, all tools, example session
-- [Architecture](docs/architecture.md): project structure, tests, extending it
+- [Designer](docs/en/designer.md): use, shortcuts, rules for dropping elements
+- [Generated code](docs/en/codegen.md): structure, functions, handlers, `gtkbgen` options
+- [MCP server](docs/en/mcp.md): setup, all tools, example session
+- [Architecture](docs/en/architecture.md): project structure, tests, extending it
 - [Notes example](examples/notes/): interface via MCP, logic in `notes-app.c`
 
 ## Project structure
@@ -114,7 +114,7 @@ tools/      gtkbgen
 mcp/        gtkb-mcp
 examples/   hello (smallest example), notes (test app)
 tests/      unit, protocol and GUI tests
-docs/       documentation (German)
+docs/       documentation (German; English in docs/en/)
 ```
 
 ## Limits
